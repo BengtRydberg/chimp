@@ -1,13 +1,14 @@
-name: chimp_cpu
 channels:
-  - pytorch
   - conda-forge
-  - defaults
+  - nodefaults
 dependencies:
-  - pytorch
+  - python
+  - pip
+  - setuptools
+  - wheel
+  - pytorch-cpu
   - torchvision
   - torchaudio
-  - cpuonly
   - cfgrib
   - netcdf4
   - pyyaml
@@ -34,6 +35,12 @@ dependencies:
   - protobuf
   - geopandas
   - jupyter-book
+  - click
+  - rich
+  - scipy
+  - pandas
+  - tensorboard
+  - seaborn
   - pip
   - pip:
     - "git+https://github.com/see-geo/pansat@refactoring"
